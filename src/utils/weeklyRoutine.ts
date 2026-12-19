@@ -1,5 +1,5 @@
 import type { CampaignDraft, ProductRecord } from '../types/trendpilot';
-import { translate, type Lang, type TKey } from '../i18n/translate.ts';
+import { translate } from '../i18n/translate.ts'; import type { Lang, TKey } from '../i18n/strings.ts';
 import {
   appendUtmParams,
   buildAffiliateDestinationUrl,
