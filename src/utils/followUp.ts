@@ -1,5 +1,4 @@
-import { translate, type Lang, type TKey } from '../i18n/translate.ts';
-
+import { translate } from '../i18n/translate.ts'; import type { Lang, TKey } from '../i18n/strings.ts';
 export type FollowUpTemplateId = 'thanks' | 'details' | 'checkin';
 
 export const FOLLOW_UP_TEMPLATES: FollowUpTemplateId[] = ['thanks', 'details', 'checkin'];
