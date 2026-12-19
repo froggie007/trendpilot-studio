@@ -1,0 +1,8 @@
+{
+  "name": "TrendPilot Studio",
+  "description": "Private, local-first marketing intelligence system for small product businesses.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
